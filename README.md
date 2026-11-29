@@ -74,3 +74,8 @@ See [Canonical identity alignment](docs/FELOH-CANONICAL-ALIGNMENT-2026-11-27.md)
 ## Livecoding research
 
 - [TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](docs/TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — proposed component topology, editor roles, timing domains and reproducible validation work packages; no integrated rig is claimed.
+
+
+## Software freedom and licence provenance
+
+The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corpus Software Freedom and GPL Governance Decision](https://github.com/donfelohke/feloh-corpus/blob/main/docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md). Preserve this repository's exact licence notices, upstream rights and component boundaries. This reference does not automatically relicense documentation, research, media, participant contributions, trademarks or third-party material; see the decision for scope and release checks.
