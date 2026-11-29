@@ -70,3 +70,7 @@ See [STEWARDSHIP.md](docs/STEWARDSHIP.md), [CONTRIBUTING.md](CONTRIBUTING.md), [
 ## Canonical alignment · 27 November 2026
 
 See [Canonical identity alignment](docs/FELOH-CANONICAL-ALIGNMENT-2026-11-27.md) for the dated cross-project definitions, evidence boundaries and repository-specific responsibilities.
+
+## Livecoding research
+
+- [TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](docs/TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — proposed component topology, editor roles, timing domains and reproducible validation work packages; no integrated rig is claimed.
