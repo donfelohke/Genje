@@ -20,6 +20,12 @@ GENJE is an authored creative practice exploring sound, algorithmic music, livec
 - [Creative practice and provenance](docs/creative-practice-and-provenance.md) · [Asset provenance](docs/asset-provenance.md).
 - [Documentation index](docs/README.md).
 
+## African knowledge, cultural memory and embodied practice
+
+- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared historical framework for African intellectual traditions, oral and manuscript knowledge, regional exchange and historical representation.
+
+GENJE's contribution is limited to contemporary creative practice, movement, sound, performance and provenance. Do not claim direct descent, uninterrupted continuity or a single continental tradition without specific evidence and community attribution.
+
 ## Research and technical direction
 
 GENJE treats movement and sound as related but distinct time-based practices. Research distinguishes:
