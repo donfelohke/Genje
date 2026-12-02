@@ -60,6 +60,8 @@ Keep cited facts, interpretation, testimony, memory and creative intention disti
 ## African histories and creative futures
 
 - [Black Hinterland — Living Culture, Embodied Knowledge and Creative Futures (2026-11-22)](BLACK-HINTERLAND-LIVITY-EMBODIED-CULTURE-AND-FUTURES-2026-11-22.md) — GENJE's bounded research on living cultural expression, movement, music, oral knowledge and ethical creative futures.
+- [Turkana intellectual history and living knowledge](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — shared historical context for oral literature, language, memory and knowledge transmission; GENJE's role is contemporary creative practice and provenance.
+- [Oruka — Sage Philosophy primary texts and critical debates](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — philosophical authorship and dialogue as comparative context, not a template imposed on all creative traditions.
 - Shared history, chronology and source register: [FELOH Corpus master dossier](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md).
 
 
