@@ -27,6 +27,8 @@ GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music
 
 - [Turkana intellectual history and living knowledge](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — contextual research on oral literature, language, memory and knowledge transmission.
 - [Oruka primary texts and critical debates](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — comparative research on philosophical authorship and dialogue.
+- [Women and epistemic authority](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/WOMEN-EPISTEMIC-AUTHORITY-AND-SAGE-PHILOSOPHY-2026-12-02.md) — critical context for authorship, recognition and representation.
+- [Oral history, translation and knowledge governance method](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/RESEARCH-METHOD-ORAL-HISTORY-TRANSLATION-AND-KNOWLEDGE-GOVERNANCE-2026-12-02.md) — consent and provenance principles for any future oral-history or cultural-memory work.
 
 ## African knowledge, cultural memory and embodied practice
 - [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared source framework for intellectual traditions, oral and manuscript knowledge, regional exchange and historical representation.
