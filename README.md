@@ -64,7 +64,7 @@ The [24 November interoperability validation record](docs/GENJE-MOVEMENT-NOTATIO
 - [IKAI](https://github.com/donfelohke/Ikai) — MIRROR / reflective-computing research.
 - [Gallery](https://github.com/donfelohke/Gallery) — asset rights, consent, provenance and approval.
 
-FELOH remains the human author and decision-maker. GLORY expresses creative greatness through GENJE / GENJENESS; it does not replace or rename the human author.
+FELOH remains the founder and author, with creative and technical decision authority. GLORY expresses creative greatness through GENJE / GENJENESS; it does not replace or rename the human author.
 
 ## Stewardship
 
