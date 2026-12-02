@@ -5,6 +5,8 @@
 
 GENJE owns creative authorship, sound, movement, performance, livecoding, cultural context and creative provenance. The Corpus owns shared definitions and evidence rules.
 
+**Canon:** GENJE's authored English interpretation is **GREATNESS**. WARENA's authored English interpretation is **THE POWERFUL**. **GENJE ZA WARENA** is the preferred creative identity/brand phrase. These authored interpretations are not dictionary definitions, translations or etymological claims. Keep documented Sheng usage and community explanations in separate attributed research records.
+
 ## Relevant disciplines
 
 | Discipline | GENJE application |
