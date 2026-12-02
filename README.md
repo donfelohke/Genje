@@ -92,3 +92,12 @@ The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corp
 ## Beauty × Movement ecosystem architecture · 2 December 2026
 
 - [Canonical Beauty × Movement — Ecosystem Architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — shared domain matrix, practice responsibilities, research and business boundaries, content/events, governance and R&D roadmap.
+
+
+## Relationship to WARENA MOVEMENT
+
+**WARENA MOVEMENT** is the developing technical programme for movement science, motion systems, sensing, capture, interfaces, timing and performance infrastructure.
+
+**GENJE ZA WARENA** remains the creative and cultural practice: Genge-rooted sound, E-Genge, livecoding, music, dance, choreography, performance and creative production. It is not a WARENA product or technical department. WARENA builds and enables; GENJE creates and embodies.
+
+The wider Beauty × Movement architecture is a strategic and R&D framework, not evidence that every programme, show, workshop, festival or service is already operating. See the [canonical architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md).
