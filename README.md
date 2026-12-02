@@ -1,6 +1,7 @@
 # GENJE — EXPRESSION
 
 **GLORY → GENJE / GENJENESS**  
+**GENJE / GENJE ZA WARENA**  
 **Authored English interpretation:** GREATNESS.  
 Genge-rooted sound · E-Genge · Livecoding · Music · Movement · Choreography
 
