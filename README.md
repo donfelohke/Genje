@@ -5,7 +5,7 @@
 **Authored English interpretation:** GREATNESS.  
 Genge-rooted sound · E-Genge · Livecoding · Music · Movement · Choreography
 
-**Human author:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)
+**Founder & creative author:** Don Feloh · [@donfelohke](https://github.com/donfelohke)
 
 GENJE is an authored creative practice exploring sound, algorithmic music, livecoding, movement, choreography and embodied performance. It brings musical and movement practices into dialogue without reducing one to the other. Within the wider programme, WARENA MOVEMENT develops the technical and operational systems for movement and performance; GENJE ZA WARENA retains cultural, artistic, choreographic and expressive authorship. WARENA builds and enables; GENJE creates and embodies.
 
