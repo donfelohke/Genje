@@ -6,9 +6,9 @@ Genge-rooted sound · E-Genge · Livecoding · Music · Movement · Choreography
 
 **Human author:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)
 
-GENJE is an authored creative practice exploring sound, algorithmic music, livecoding, movement, choreography and embodied performance. It brings musical and movement practices into dialogue without reducing one to the other.
+GENJE is an authored creative practice exploring sound, algorithmic music, livecoding, movement, choreography and embodied performance. It brings musical and movement practices into dialogue without reducing one to the other. Within the wider programme, WARENA MOVEMENT develops the technical and operational systems for movement and performance; GENJE ZA WARENA retains cultural, artistic, choreographic and expressive authorship. WARENA builds and enables; GENJE creates and embodies.
 
-**GENJE / GENJE ZA WARENA** expresses a creative and enabling relationship. GENJE remains an independent practice; it is not a WARENA product, company, subsidiary, checkout or booking surface. **ONLY NAKEBUSEN TRANSACTS.**
+**GENJE ZA WARENA** expresses a creative relationship with WARENA without collapsing their responsibilities. WARENA MOVEMENT develops technical systems; GENJE owns the cultural, artistic, choreographic and expressive practice. GENJE remains independent creative authorship, not a WARENA product, company, subsidiary, checkout or booking surface. **ONLY NAKEBUSEN TRANSACTS.**
 
 ## Start here
 
@@ -60,8 +60,8 @@ The [24 November interoperability validation record](docs/GENJE-MOVEMENT-NOTATIO
 
 - [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity, governance, evidence and provenance.
 - [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — GRACE / ROOT: beauty, heritage, craft and sole transaction interface.
-- [WARENA](https://github.com/donfelohke/WARENA) — GRIT / CAPABILITY: libre-first systems engineering and infrastructure.
-- [IKAI](https://github.com/donfelohke/Ikai) — MIRROR / reflective-computing research.
+- [WARENA](https://github.com/donfelohke/WARENA) — GRIT / CAPABILITY: libre-first systems engineering, infrastructure and the developing WARENA MOVEMENT technical programme.
+- [IKAI](https://github.com/donfelohke/Ikai) — integration R&D / MIRROR: IKAI = NAKEBUSEN + WARENA through reflective computing; work in progress, not a released product or transaction domain.
 - [Gallery](https://github.com/donfelohke/Gallery) — asset rights, consent, provenance and approval.
 
 FELOH remains the founder and author, with creative and technical decision authority. GLORY expresses creative greatness through GENJE / GENJENESS; it does not replace or rename the human author.
