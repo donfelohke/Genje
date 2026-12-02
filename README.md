@@ -23,6 +23,8 @@ GENJE is an authored creative practice exploring sound, algorithmic music, livec
 ## African knowledge, cultural memory and embodied practice
 
 - [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared historical framework for African intellectual traditions, oral and manuscript knowledge, regional exchange and historical representation.
+- [Turkana intellectual history and living knowledge](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — contextual source for oral literature, language and memory; no direct cultural descent or uniform tradition is implied.
+- [Oruka — Sage Philosophy primary texts and critical debates](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — comparative work on individual philosophical authorship and dialogic reasoning.
 
 GENJE's contribution is limited to contemporary creative practice, movement, sound, performance and provenance. Do not claim direct descent, uninterrupted continuity or a single continental tradition without specific evidence and community attribution.
 
