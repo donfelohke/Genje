@@ -23,6 +23,11 @@ GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music
 - [Performance record](performance-record.md).
 - [Creative identity and GENJE ZA WARENA](GENJE-ZA-WARENA-CREATIVE-IDENTITY-2026-11-24.md).
 
+## African knowledge, cultural memory and embodied practice
+- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared source framework for intellectual traditions, oral and manuscript knowledge, regional exchange and historical representation.
+
+GENJE-specific work remains responsible for contemporary performance, movement, sound, authorship and consent; no unsupported descent or continuity claim is implied.
+
 ## Research
 - [Santuri-Informed GENJE Programme Framework (2026-11-30)](SANTURI-INSPIRED-GENJE-PROGRAMME-FRAMEWORK-2026-11-30.md) — proposed Sessions, Archives, Labs, Gatherings and Residencies; not launched programmes.
 - [TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — component architecture, Emacs / SCIDE roles, timing, reproducibility and validation work packages.
