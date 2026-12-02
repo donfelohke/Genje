@@ -3,6 +3,7 @@
 GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music, movement, choreography and choreohacking. This index routes creative work, technical research and provenance records.
 
 ## Start here
+- [Meaning, signs and creative practice crosswalk (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-CROSSWALK-2026-12-02.md) — semiotics, aesthetics, rhetoric, cultural interpretation and creative provenance.
 - [Knowledge base index](knowledge-base-index.md).
 - [Practice](PRACTICE.md).
 - [Identity](IDENTITY.md).
