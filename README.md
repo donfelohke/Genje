@@ -87,3 +87,8 @@ See [Canonical identity alignment](docs/FELOH-CANONICAL-ALIGNMENT-2026-11-27.md)
 ## Software freedom and licence provenance
 
 The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corpus Software Freedom and GPL Governance Decision](https://github.com/donfelohke/feloh-corpus/blob/main/docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md). Preserve this repository's exact licence notices, upstream rights and component boundaries. This reference does not automatically relicense documentation, research, media, participant contributions, trademarks or third-party material; see the decision for scope and release checks.
+
+
+## Beauty × Movement ecosystem architecture · 2 December 2026
+
+- [Canonical Beauty × Movement — Ecosystem Architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — shared domain matrix, practice responsibilities, research and business boundaries, content/events, governance and R&D roadmap.
