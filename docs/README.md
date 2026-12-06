@@ -64,3 +64,6 @@ GENJE-specific work remains responsible for contemporary performance, movement, 
 
 ## Portfolio technology programme · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — GENJE's creative, livecoding, audiovisual and movement capabilities with technology and provenance boundaries.
+
+## Portfolio technology boundary · 6 December 2026
+- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/capability map. GENJE retains cultural, creative, choreographic and expressive authorship; WARENA enables technical infrastructure without owning the creative practice.
