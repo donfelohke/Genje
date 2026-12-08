@@ -1,15 +1,15 @@
 # GENJE — EXPRESSION
 
-**GENJE ZA WARENA**  
+**GENJE / GENJE ZA WARENA**  
 **Authored English interpretation:** GREATNESS.
 
-GENJE is a Genge-rooted creative practice exploring sound, E-Genge, livecoding, music, movement, choreography and embodied performance. It brings these practices into dialogue while preserving their distinct forms, histories and authorship.
+GENJE is the GLORY / EXPRESSION practice: a Genge-rooted creative practice exploring sound, E-Genge, livecoding, music, movement, choreography and embodied performance. It brings these practices into dialogue while preserving their distinct forms, histories and authorship.
 
 **WARENA builds and enables. GENJE creates and embodies.**
 
 ## Creative practice
 
-GENJE develops an authored relationship between sound, code, movement and performance. It is an independent creative practice—not a WARENA product, subsidiary, company, checkout or booking interface.
+GENJE develops an authored relationship between sound, code, movement and performance. It is an independent creative practice—not a WARENA product, company, subsidiary, checkout or booking surface.
 
 The name and its interpretation are founder-authored language, not presented as a literal translation or universal linguistic claim.
 
