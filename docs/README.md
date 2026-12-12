@@ -36,6 +36,9 @@ GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music
 
 GENJE-specific work remains responsible for contemporary performance, movement, sound, authorship and consent; no unsupported descent or continuity claim is implied.
 
+## Beauty Content & Experience · 12 December 2026
+- [GENJE Beauty Content & Experience Programme](GENJE-BEAUTY-CONTENT-AND-EXPERIENCE-PROGRAMME-2026-12-12.md) — format catalogue, editorial/aesthetic framework, production pipeline, tools, spaces, events, sustainability hypotheses and implementation roadmap. RESEARCH / NOT LAUNCHED.
+
 ## Research
 - [Santuri-Informed GENJE Programme Framework (2026-11-30)](SANTURI-INSPIRED-GENJE-PROGRAMME-FRAMEWORK-2026-11-30.md) — proposed Sessions, Archives, Labs, Gatherings and Residencies; not launched programmes.
 - [TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — component architecture, Emacs / SCIDE roles, timing, reproducibility and validation work packages.
