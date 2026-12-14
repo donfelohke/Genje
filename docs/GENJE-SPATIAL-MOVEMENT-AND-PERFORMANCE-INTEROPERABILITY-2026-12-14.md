@@ -141,8 +141,8 @@ They must not claim to infer artistic intention, cultural meaning, authenticity,
 - [Movement notation and interoperability validation](GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md)
 - [Labanotation and movement-score research](LABANOTATION-MOVEMENT-SCORE-RESEARCH-2026-11.md)
 - [Embodied spatial interaction research](EMBODIED-SPATIAL-INTERACTION-RESEARCH-2026-11-14.md)
-- [WARENA XR and RSI update](https://github.com/donfelohke/WARENA/blob/research/xr-spatial-rsi-update-2026-12-14/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md)
-- [IKAI RSI architecture](https://github.com/donfelohke/Ikai/blob/research/reflective-spatial-interface-2026-12-14/docs/IKAI-REFLECTIVE-SPATIAL-INTERFACE-ARCHITECTURE-2026-12-14.md)
+- [WARENA XR and RSI update](https://github.com/donfelohke/WARENA/pull/90)
+- [IKAI RSI architecture](https://github.com/donfelohke/Ikai/pull/60)
 - [Corpus oral history, translation and knowledge governance method](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/RESEARCH-METHOD-ORAL-HISTORY-TRANSLATION-AND-KNOWLEDGE-GOVERNANCE-2026-12-02.md)
 
 **Status:** RESEARCH. No implementation, recording programme, dataset, commercial offer or publication approval is proposed by this document.
