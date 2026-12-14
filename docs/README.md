@@ -1,3 +1,7 @@
+## Spatial movement and reflective computing · 14 December 2026
+
+- [Spatial Movement, Choreography and Performance Interoperability](GENJE-SPATIAL-MOVEMENT-AND-PERFORMANCE-INTEROPERABILITY-2026-12-14.md) — connects movement IR, notation, music timelines and creative provenance to the proposed reflective spatial interface; defines data-layer separation, coordinate/timebase requirements, synthetic validation and cultural governance. RESEARCH / NO CAPTURE PIPELINE OR CONVERTER CLAIM.
+
 # GENJE Documentation Index
 
 GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music, movement, choreography and choreohacking. This index routes creative work, technical research and provenance records.
