@@ -7,6 +7,10 @@ GENJE is the GLORY / EXPRESSION practice: a Genge-rooted creative practice explo
 
 **WARENA builds and enables. GENJE creates and embodies.**
 
+## Public platform
+
+[FELOH public website](https://donfelohke.github.io/) introduces GENJE within the wider FELOH ecosystem. This repository remains authoritative for GENJE creative work, research, authorship, collaborators and provenance; GENJE remains distinct from WARENA engineering and NAKEBUSEN transactions.
+
 ## Creative practice
 
 GENJE develops an authored relationship between sound, code, movement and performance. It is an independent creative practice—not a WARENA product, company, subsidiary, checkout or booking surface.
