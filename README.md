@@ -15,6 +15,8 @@ The name and its interpretation are founder-authored language, not presented as 
 
 ## Start here
 
+- [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
+
 - [Practice](docs/PRACTICE.md) · [Identity](docs/IDENTITY.md) · [Relationships](docs/RELATIONSHIPS.md).
 - [Knowledge base index](docs/knowledge-base-index.md) · [Documentation index](docs/README.md).
 - [Movement IR and motion research](docs/GENJE-MOVEMENT-IR-AND-MOTION-RESEARCH-2026-11-20.md).
