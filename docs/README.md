@@ -2,6 +2,11 @@
 
 ## Spatial movement and reflective computing · 14 December 2026
 
+## Portfolio ownership and authority · 21 December 2026
+
+The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+
+
 - [Spatial Movement, Choreography and Performance Interoperability](GENJE-SPATIAL-MOVEMENT-AND-PERFORMANCE-INTEROPERABILITY-2026-12-14.md) — connects movement IR, notation, music timelines and creative provenance to the proposed reflective spatial interface; defines data-layer separation, coordinate/timebase requirements, synthetic validation and cultural governance. RESEARCH / NO CAPTURE PIPELINE OR CONVERTER CLAIM.
 
 GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music, movement, choreography and choreohacking. This index routes creative work, technical research and provenance records.
