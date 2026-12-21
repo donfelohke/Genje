@@ -49,3 +49,10 @@ Credit composers, performers, choreographers, notators, collaborators and source
 
 **GLORY · GENJE / GENJENESS**  
 **GENJE ZA WARENA**
+
+
+## Portfolio system
+
+The GLORY creative practice for Genge-rooted sound, code, movement and performance. Preserve authorship, consent and cultural context.
+
+The canonical cross-repository presentation, ownership map, audience journeys, maturity labels and evidence rules are maintained in the [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md). This repository remains authoritative for its specialist subject; the shared guide does not replace its governance or detailed records.
