@@ -16,3 +16,11 @@
 - Use a focused branch and pull request; describe the creative/technical intent, materials and rights involved, checks performed, and limitations.
 - Preserve reversible source material and document reproduction steps when applicable.
 - Never claim a performance, build, or deployment was tested unless evidence supports the claim.
+
+
+## Public copy and editorial standard
+- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) to public summaries, repository descriptions and project updates.
+- Keep this repository's specialist facts, evidence and maturity authoritative here; link to the shared standard rather than duplicating it.
+- Use the GENJE / GLORY register: Use rhythmic, embodied and culturally specific language grounded in actual sound, movement, code, score, rehearsal, performance or source records. Credit collaborators and source communities. Distinguish research, proposal, work-in-progress, rehearsal and public performance.
+- Do not invent outcomes, metrics, credits, capabilities, permissions, releases or deployment status.
+- Use focused branches and pull requests; preserve provenance and human review boundaries.
