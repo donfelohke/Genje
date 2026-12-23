@@ -57,3 +57,8 @@ Credit composers, performers, choreographers, notators, collaborators and source
 ## Portfolio context
 
 The canonical cross-repository ownership map, public presentation, audience journeys and evidence standards are maintained in the [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) and [Portfolio Operating Guide](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-OPERATING-GUIDE.md). These shared references do not replace this repository's specialist records or governance.
+
+
+## Public copy and editorial standard
+
+This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use rhythmic, embodied and culturally specific language grounded in actual sound, movement, code, score, rehearsal, performance or source records. Credit collaborators and source communities. Distinguish research, proposal, work-in-progress, rehearsal and public performance. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
