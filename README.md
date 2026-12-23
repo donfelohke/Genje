@@ -54,14 +54,6 @@ Credit composers, performers, choreographers, notators, collaborators and source
 **GLORY · GENJE / GENJENESS**  
 **GENJE ZA WARENA**
 
+## Portfolio context
 
-## Portfolio system
-
-The GLORY creative practice for Genge-rooted sound, code, movement and performance. Preserve authorship, consent and cultural context.
-
-The canonical cross-repository presentation, ownership map, audience journeys, maturity labels and evidence rules are maintained in the [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md). This repository remains authoritative for its specialist subject; the shared guide does not replace its governance or detailed records.
-
-
-## Public presentation alignment
-
-The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care conversion in Eldoret and provides a secondary, source-linked F3L0H portfolio. The editorial direction is beauty editorial × technical minimalism: expressive serif headings, readable interface sans and monospace project metadata. Show work rather than unsupported claims; use authentic imagery only with channel-specific approval. The website is a presentation surface, not the authority for specialist records. Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE. Only NAKEBUSEN transacts. WARENA enables; GENJE expresses; IKAI researches; Gallery governs assets; the corpus governs shared records. Distinguish live work, prototypes and research; verify source links and status before publication. See the [public page source](https://github.com/donfelohke/donfelohke.github.io) and [corpus](https://github.com/donfelohke/feloh-corpus).
+The canonical cross-repository ownership map, public presentation, audience journeys and evidence standards are maintained in the [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) and [Portfolio Operating Guide](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-OPERATING-GUIDE.md). These shared references do not replace this repository's specialist records or governance.
