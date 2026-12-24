@@ -29,11 +29,13 @@ GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music
 - [Movement and music interoperability study](GENJE-MOVEMENT-MUSIC-INTEROPERABILITY-STUDY-2026-11-20.md).
 - [Movement notation and interoperability validation](GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md).
 - [Labanotation and movement-score research](LABANOTATION-MOVEMENT-SCORE-RESEARCH-2026-11.md).
+- [Microsoft LabanotationSuite and Movement Annotation Tools](https://github.com/donfelohke/Genje/pull/74) — bounded tool-identity and capability comparison; robotics gesture authoring is not equivalent to full-body dance notation.
 - [WARENA-XR-01 — Extended Reality and Spatial Computing Master Research Programme](https://github.com/donfelohke/WARENA/pull/104) — systems/runtime and spatial-data research supporting movement-centred workflows; includes a bounded audit of Microsoft's LabanotationSuite. GENJE remains authoritative for choreographic authorship, movement interpretation, performance practice and cultural consent.
 - [Kinetics, livecoding and IKAI interaction](KINETICS-LIVECODING-AND-IKAI-INTERACTION-2026-11-18.md).
 
 ## Creative provenance and performance
 - [Creative practice and provenance](creative-practice-and-provenance.md).
+- [Free Culture, Live Coding and Performance Practice](GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md) — merged practice crosswalk for TOPLAP, Algorave, rights, editable sources and consent.
 - [Source register and work-record templates](GENJE-SOURCE-REGISTER-AND-WORK-RECORD-TEMPLATES-2026-11-21.md).
 - [Asset provenance](asset-provenance.md).
 - [Performance record](performance-record.md).
