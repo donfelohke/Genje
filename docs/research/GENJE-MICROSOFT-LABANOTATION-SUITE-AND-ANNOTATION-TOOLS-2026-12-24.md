@@ -133,3 +133,28 @@ Do not begin with automatic choreography, full-body AI capture or a universal ed
 - WARENA Movement + Compute foundations and KineKit architecture: see WARENA documentation index.
 
 **Disposition:** the Microsoft suite is now identified precisely and its narrow robotics/upper-torso scope is documented. It should inform comparative research, not dictate KineKit architecture or be represented as a complete digital Labanotation solution.
+
+
+## Evidence refresh — 24 December 2026: notation authority and practitioner governance
+
+The International Council of Kinetography Laban (ICKL) identifies Kinetography Laban/Labanotation as the movement-notation system originating with Rudolf Laban. ICKL states that it was founded in 1959 and that its members/fellows work on the system's orthography, principles, research and application. The Dance Notation Bureau describes Labanotation as a symbolic system for recording movement and documents its role in preserving choreographic works for later study and performance. Its library description notes that ICKL technical papers and proceedings preserve the ongoing consensus-based development of notation standards.
+
+**Research consequence:** software interoperability must not be allowed to redefine the notation system. GENJE's research should consult qualified notators, choreographers, performers and the ICKL/DNB knowledge base before fixing symbol grammar, score semantics or validation rules. A computer-vision estimate, joint trajectory, event annotation or robotics gesture JSON is not automatically a valid Labanotation score.
+
+### Revised authority and validation rules
+
+1. Record the notation tradition and orthographic version used by every score.
+2. Attribute the notator, choreographer, performer, editor and any machine-assisted transformation separately.
+3. Preserve the original score and revision history; never silently rewrite notation from inferred pose data.
+4. Test score readability and interpretability with qualified practitioners, not only software round-trips.
+5. Treat simultaneity, body-part pathways, support, direction, level, duration and dynamic/qualitative interpretation as notation semantics requiring domain review.
+6. Separate copyright in choreography, notation authorship, performance, recording, source software and datasets.
+7. Preserve cultural context and practitioner authority; do not assume one notation vocabulary captures all African movement practices.
+
+Sources:
+- https://ickl.org/ — ICKL mission, history and orthographic/principle authority.
+- https://www.dancenotation.org/about-the-dnb/ — Dance Notation Bureau's Labanotation and preservation mandate.
+- https://www.dancenotation.org/about-the-library/ — ICKL collection, technical papers and consensus-based notation development.
+- https://microsoft.github.io/LabanotationSuite/ — Microsoft suite's stated upper-torso scope.
+
+**Disposition:** this strengthens the practitioner/standards review gate. It does not imply ICKL endorsement, DNB partnership, rights clearance or software adoption.
