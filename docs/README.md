@@ -19,7 +19,10 @@ GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music
 - [Relationships](RELATIONSHIPS.md).
 - [Stewardship](STEWARDSHIP.md).
 
+
 ## Kinetography Lab · 24 December 2026
+
+- [Microsoft Labanotation Suite and Movement Annotation Tools](research/GENJE-MICROSOFT-LABANOTATION-SUITE-AND-ANNOTATION-TOOLS-2026-12-24.md) — identifies Microsoft's robotics-oriented LabanotationSuite, documents its upper-torso scope and compares LabanWriter, KineScribe and VideoAnnotator. RESEARCH ONLY; no adoption or implementation.
 - [KINETOGRAPHY LAB Research Programme](KINETOGRAPHY-LAB-RESEARCH-PROGRAMME-2026-12-24.md) — scholarly/practitioner bibliography, notation taxonomy, annotation-tool landscape, Microsoft suite identification, Movement IR, interoperability, MVP hypothesis, bottom-up TAM/SAM/SOM and validation gates. RESEARCH / NO PRODUCT OR MARKET VALIDATION CLAIM.
 
 ## Movement and interoperability
