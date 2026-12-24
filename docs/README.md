@@ -98,3 +98,8 @@ GENJE-specific work remains responsible for contemporary performance, movement, 
 
 - [Free Culture, Live Coding and Performance Practice](GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md) — crosswalk for TOPLAP, Algorave, Free Cultural Works, rights, performance records and creative source preservation. RESEARCH / PRACTICE CROSSWALK; no new manifesto or event standard.
 - Shared rights, LibreSource and community-protocol map: [FELOH Free Culture and LibreSource Research Map](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md).
+
+
+## Portfolio research reconciliation · 24 December 2026
+
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update and integration register. GENJE retains authority over choreographic authorship, notation practice, movement interpretation, cultural context and creative provenance; technical interchange does not flatten these distinct records.
