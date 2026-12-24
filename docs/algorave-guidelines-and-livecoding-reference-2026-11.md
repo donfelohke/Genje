@@ -57,3 +57,11 @@ This note summarises principles and links to the original document. It does not 
 - [GENJE Knowledge Base](knowledge-base-index.md)
 - [FELOH Corpus](https://github.com/donfelohke/feloh-corpus)
 - [WARENA](https://github.com/donfelohke/WARENA)
+
+## TOPLAP and community conduct references
+
+The [TOPLAP Read_me paper](https://toplap.org/wiki/Read_me_paper.html) is a historical primary reference for live coding as writing/modifying a running program, code as instrument and the relationship between algorithm, performance and audience. Read its Lubeck04 manifesto in historical context; it is not a universal contemporary compliance test.
+
+The [Algorave community code of conduct](https://github.com/Algorave/algoraveconduct) is a separate event-practice reference. Check the current text and licence before adapting it. Local event organisers remain responsible for an accessible reporting route, participant safety, consent and locally appropriate event governance.
+
+For the broader distinction between software freedom, Free Cultural Works, editable sources, rights and community protocols, see [GENJE Free Culture, Live Coding and Performance Practice](GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md) and the [FELOH Free Culture and LibreSource Research Map](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md).

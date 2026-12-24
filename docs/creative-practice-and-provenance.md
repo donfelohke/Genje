@@ -50,3 +50,9 @@ Describe the actual work and its status in plain language. Keep research notes a
 - [ ] Movement/participant privacy and accessibility considered.
 - [ ] Private or sensitive material excluded.
 - [ ] Changes reviewed through a branch and pull request.
+
+## Free Culture, source availability and rights boundaries
+
+A public recording, flattened export or accessible repository does not by itself make a work a Free Cultural Work or establish that it can be reproduced. Where rights and consent permit, record the preferred editable source materials, exact versions, dependencies, provenance and instructions needed to revisit the work. Apply the Free Cultural Works definition and Creative Commons guidance to suitable cultural works; use the FELOH GPL decision for software only where applicable. Assess composition, sound recording, performer, image, dataset, participant and community-held rights separately.
+
+“LibreSource” is a FELOH working concept for practical source availability, rights, usability and continuity—not an established external standard or a requirement to disclose restricted material. Respect consent, privacy, cultural protocols and applicable law. See the [GENJE Free Culture, Live Coding and Performance Practice](GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md) crosswalk.
