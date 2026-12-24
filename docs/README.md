@@ -19,6 +19,9 @@ GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music
 - [Relationships](RELATIONSHIPS.md).
 - [Stewardship](STEWARDSHIP.md).
 
+## Kinetography Lab · 24 December 2026
+- [KINETOGRAPHY LAB Research Programme](KINETOGRAPHY-LAB-RESEARCH-PROGRAMME-2026-12-24.md) — scholarly/practitioner bibliography, notation taxonomy, annotation-tool landscape, Microsoft suite identification, Movement IR, interoperability, MVP hypothesis, bottom-up TAM/SAM/SOM and validation gates. RESEARCH / NO PRODUCT OR MARKET VALIDATION CLAIM.
+
 ## Movement and interoperability
 - [Movement IR and motion research](GENJE-MOVEMENT-IR-AND-MOTION-RESEARCH-2026-11-20.md).
 - [Movement and music interoperability study](GENJE-MOVEMENT-MUSIC-INTEROPERABILITY-STUDY-2026-11-20.md).
