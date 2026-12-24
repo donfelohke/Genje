@@ -82,3 +82,8 @@ GENJE-specific work remains responsible for contemporary performance, movement, 
 
 ## Portfolio technology boundary · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/capability map. GENJE retains cultural, creative, choreographic and expressive authorship; WARENA enables technical infrastructure without owning the creative practice.
+
+## Free Culture and live-coding practice · 24 December 2026
+
+- [Free Culture, Live Coding and Performance Practice](GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md) — crosswalk for TOPLAP, Algorave, Free Cultural Works, rights, performance records and creative source preservation. RESEARCH / PRACTICE CROSSWALK; no new manifesto or event standard.
+- Shared rights, LibreSource and community-protocol map: [FELOH Free Culture and LibreSource Research Map](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md).
