@@ -102,4 +102,4 @@ GENJE-specific work remains responsible for contemporary performance, movement, 
 
 ## Portfolio research reconciliation · 24 December 2026
 
-- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update and integration register. GENJE retains authority over choreographic authorship, notation practice, movement interpretation, cultural context and creative provenance; technical interchange does not flatten these distinct records.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — shared evidence update and integration register. GENJE retains authority over choreographic authorship, notation practice, movement interpretation, cultural context and creative provenance; technical interchange does not flatten these distinct records.
