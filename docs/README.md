@@ -11,9 +11,6 @@
 
 The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
-
-- [Spatial Movement, Choreography and Performance Interoperability](GENJE-SPATIAL-MOVEMENT-AND-PERFORMANCE-INTEROPERABILITY-2026-12-14.md) — connects movement IR, notation, music timelines and creative provenance to the proposed reflective spatial interface; defines data-layer separation, coordinate/timebase requirements, synthetic validation and cultural governance. RESEARCH / NO CAPTURE PIPELINE OR CONVERTER CLAIM.
-
 GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music, movement, choreography and choreohacking. This index routes creative work, technical research and provenance records.
 
 ## Start here
@@ -29,6 +26,10 @@ GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music
 
 - [Microsoft Labanotation Suite and Movement Annotation Tools](research/GENJE-MICROSOFT-LABANOTATION-SUITE-AND-ANNOTATION-TOOLS-2026-12-24.md) — identifies Microsoft's robotics-oriented LabanotationSuite, documents its upper-torso scope and compares LabanWriter, KineScribe and VideoAnnotator. RESEARCH ONLY; no adoption or implementation.
 - [KINETOGRAPHY LAB Research Programme](KINETOGRAPHY-LAB-RESEARCH-PROGRAMME-2026-12-24.md) — scholarly/practitioner bibliography, notation taxonomy, annotation-tool landscape, Microsoft suite identification, Movement IR, interoperability, MVP hypothesis, bottom-up TAM/SAM/SOM and validation gates. RESEARCH / NO PRODUCT OR MARKET VALIDATION CLAIM.
+
+## Spatial movement and reflective computing · 14 December 2026
+
+- [Spatial Movement, Choreography and Performance Interoperability](GENJE-SPATIAL-MOVEMENT-AND-PERFORMANCE-INTEROPERABILITY-2026-12-14.md) — connects movement IR, notation, music timelines and creative provenance to the proposed reflective spatial interface; defines data-layer separation, coordinate/timebase requirements, synthetic validation and cultural governance. RESEARCH / NO CAPTURE PIPELINE OR CONVERTER CLAIM.
 
 ## Movement and interoperability
 - [Movement IR and motion research](GENJE-MOVEMENT-IR-AND-MOTION-RESEARCH-2026-11-20.md).
